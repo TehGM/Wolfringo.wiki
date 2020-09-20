@@ -1,1 +1,1 @@
-**Wolfringo** is developed by [TehGM](https://github.com/TehGM) and licensed under [MIT License](https://github.com/TehGM/Wolfringo/blob/master/LICENSE) (GNU AGPL-3.0).
+**Wolfringo** is developed by [TehGM](https://github.com/TehGM) and licensed under [MIT License](https://github.com/TehGM/Wolfringo/blob/master/LICENSE).
