@@ -10,7 +10,10 @@ Default means to install Wolfringo is through NuGet package.
     ```
 
 ### Older versions
-If you really need to install older version (0.1.0 - 0.3.X) of Wolfringo, you need to use GitHub Packages. 
+If you need to install older version (0.1.0 - 0.3.X) of Wolfringo, you need to use GitHub Packages. 
+
+> Note: versions 0.1.X and 0.2.X are unstable and therefore deprecated. Use at own risk.
+> The first version safe for use is 0.3.0.
 
 1. Create a GitHub personal access token (PAT): https://github.com/settings/tokens/new. Make sure you check `read:packages` scope.
 2. Run following commands to authenticate with GitHub Packages, replacing `<GithubUsername>` and `<GithubToken>` with your github username and generated PAT, respectively:
