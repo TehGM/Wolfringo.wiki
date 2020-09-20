@@ -1,3 +1,4 @@
+## Installing using Package Manager
 Default means to install Wolfringo is through NuGet package.
 
 1. Install package in your project
